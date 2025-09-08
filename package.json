@@ -1,0 +1,12 @@
+{
+  "name": "2201641530155",
+  "version": "1.0.0",
+  "description": "## Repository Structure - LoggingMiddleware/ - BackendTestSubmission/ - FrontendTestSubmission/ (if applicable)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
